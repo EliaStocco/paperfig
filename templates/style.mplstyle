@@ -1,0 +1,4 @@
+# Project style for paperfig, loaded after the base style.
+# Set the fonts so that the figures match the LaTeX document; delete this line
+# to keep the LaTeX default (Computer Modern), e.g. for REVTeX manuscripts.
+text.latex.preamble : \usepackage[T1]{fontenc}\usepackage{lmodern}

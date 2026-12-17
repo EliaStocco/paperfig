@@ -1,0 +1,40 @@
+# ===============================
+# paperfig base style. Project styles loaded after it may override any entry;
+# they should at least set the LaTeX fonts of the document (text.latex.preamble).
+# ===============================
+
+# Use LaTeX for text rendering
+text.usetex : True
+
+# Default figure size; setup() sets the width to the text width of the preset
+figure.figsize : 6, 2.5
+
+# Font setup
+font.family : serif
+font.size : 10
+
+# Axes labels
+axes.labelsize : 10
+axes.titlesize : 10
+
+# Tick labels
+xtick.labelsize : 10
+ytick.labelsize : 10
+
+# Legend
+legend.fontsize : 10
+legend.handletextpad : 0.3
+legend.loc : best
+legend.facecolor : white
+legend.edgecolor : black
+legend.framealpha : 1
+
+# Line and marker defaults
+lines.linewidth : 1.2
+lines.markersize : 4
+
+# DPI for vector output
+savefig.dpi : 300
+
+# Tight layout works better for journals
+figure.autolayout : True

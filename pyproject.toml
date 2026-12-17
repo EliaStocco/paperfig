@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paperfig"
+version = "0.2.0"
+description = "Matplotlib helpers for publication figures in scientific journals and PhD theses."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Elia Stocco"}]
+keywords = ["matplotlib", "scientific-visualization", "publication-figures", "latex"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Framework :: Matplotlib",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "matplotlib>=3.6"]
+
+[project.urls]
+Repository = "https://github.com/EliaStocco/paperfig"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+paperfig = ["base.mplstyle"]
